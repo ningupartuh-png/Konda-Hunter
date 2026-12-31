@@ -11,7 +11,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Fieldnote home"><span class="brand-mark">F</span><span>fieldnote<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Main navigation"><a href="#sources">Search sources</a><a href="#review">Review a role</a><a href="#tracker">My tracker</a></nav>
+    <nav aria-label="Main navigation"><a href="#sources">Search sources</a><a href="#review">Review a role</a><a href="#application-flow">Application steps</a><a href="#tracker">My tracker</a></nav>
     <span class="privacy"><span class="privacy-dot"></span>Saved in this browser</span>
   </header>
 
@@ -58,6 +58,8 @@
       </div>
     </section>
 
+    <section class="check-section" id="application-flow"><div class="check-icon">↗</div><div><p class="eyebrow">FROM MATCH TO APPLICATION</p><h2>Keep each step moving.</h2></div><div class="checks"><article><b>01</b><h3>Keep facts local</h3><p>Store verified skills, qualifications, sectors, and experience in this browser.</p></article><article><b>02</b><h3>Review the fit</h3><p>Check the match evidence, sponsorship status, and missing requirements.</p></article><article><b>03</b><h3>Prepare materials</h3><p>Copy a job-specific prompt to your chosen AI chat, then review every draft and answer.</p></article><article><b>04</b><h3>Track the outcome</h3><p>Update the stage after you submit, hear back, or receive an offer.</p></article></div><p class="source-footnote">This public GitHub Pages site cannot upload your CV, log in to employer portals, submit forms, or monitor email. Do not store passwords or sensitive personal details here.</p></section>
+
     <section class="section tracker-section" id="tracker">
       <div class="section-heading"><div><p class="eyebrow">KEEP THE SIGNAL, LOSE THE SCRAMBLE</p><h2>Your opportunity tracker.</h2></div><p class="section-note">Add a role you found, save its source, and keep the next action visible. Your entries stay on this device.</p></div>
       <div class="tracker-layout">
@@ -66,7 +68,7 @@
           <label>Job title<input name="title" required placeholder="e.g. HSE Advisor"></label>
           <div class="form-row"><label>Employer<input name="company" required placeholder="Company name"></label><label>Location<input name="location" placeholder="City / region"></label></div>
           <div class="form-row"><label>Posting link<input name="url" type="url" placeholder="https://…"></label><label>Posting date<input name="date" type="date"></label></div>
-          <div class="form-row"><label>Sponsorship evidence<select name="sponsorship"><option value="unknown">Not checked yet</option><option value="stated">Posting says support is available</option><option value="unavailable">Posting says no support / existing right required</option></select></label><label>Stage<select name="stage"><option>To review</option><option>Shortlisted</option><option>Preparing</option><option>Applied</option><option>Interview</option><option>Closed</option></select></label></div>
+          <div class="form-row"><label>Sponsorship evidence<select name="sponsorship"><option value="unknown">Not checked yet</option><option value="stated">Posting says support is available</option><option value="unavailable">Posting says no support / existing right required</option></select></label><label>Stage<select name="stage"><option>To review</option><option>Shortlisted</option><option>Preparing application</option><option>Awaiting your approval</option><option>Applied</option><option>Interview</option><option>Offer received</option><option>Closed</option></select></label></div>
           <label>Notes<textarea name="notes" rows="3" placeholder="Fit, requirements, questions to verify…"></textarea></label>
           <button class="button button-dark" type="submit">Save opportunity <span aria-hidden="true">＋</span></button>
           <p class="form-hint">Keep sensitive details out of the notes if you might share this screen.</p>
