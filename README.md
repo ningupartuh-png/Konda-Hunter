@@ -5,12 +5,15 @@ A free, static job-search workspace for GitHub Pages. It provides reputable sour
 ## What it does
 
 - Opens public job sources for Canada, UAE, Australia, USA, Luxembourg, and Finland.
-- Scores a pasted posting locally using a transparent rule-based rubric: role title (40), candidate keyword overlap (20), sector overlap (15), experience fit (10), and source/freshness evidence (15).
+- Scores a pasted posting locally using scoring v2: title and duty fit (40), qualification fit (20), sector fit (15), experience fit (10), and source/freshness evidence (15).
+- Matches candidate terms with basic spelling and HSE/ EHS / adviser aliases; each field is scored independently so qualifications do not get blended with duties. The result displays matched terms so the user can review the evidence.
 - Flags sponsorship as stated, unclear, or unavailable; sponsorship is shown separately from the score.
 - Builds a review prompt that the candidate can copy to an AI chat they choose.
 - Saves role details and application stages in the current browser using local storage.
 - Exports a JSON backup and can clear local entries.
 - Works without an API key or paid service.
+
+Scoring is an aid for prioritizing research, not a hiring prediction. The match score is not proof that an employer will sponsor a work permit. A high score cannot override a posting that requires existing work rights. Older tracker entries retain their original saved scores; new role reviews use scoring v2.
 
 ## What it does not do
 
@@ -32,3 +35,4 @@ GitHub Pages on GitHub Free requires a public repository, and the published site
 ## Local preview
 
 Open `index.html` in a current browser. No installation is required.
+
