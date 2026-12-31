@@ -10,7 +10,7 @@ A free, static job-search workspace for GitHub Pages. It provides reputable sour
 - Flags sponsorship as stated, unclear, or unavailable; sponsorship is shown separately from the score.
 - Builds a review prompt that the candidate can copy to an AI chat they choose.
 - Builds an application-preparation prompt for a tailored CV summary, cover letter, requirement gaps, and questions that need the candidate's answer. It never instructs an AI chat to submit or contact an employer.
-- Saves role details and application stages in the current browser using local storage. Stages can be changed directly on each tracked role.
+- Saves reviewed posting text and the candidate facts used for that review in the current browser, so the application-preparation prompt can be copied later from the tracker without pasting the posting again. Stages can also be changed directly on each tracked role.
 - Exports a JSON backup and can clear local entries.
 - Works without an API key or paid service.
 
