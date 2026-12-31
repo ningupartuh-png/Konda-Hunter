@@ -11,7 +11,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Fieldnote home"><span class="brand-mark">F</span><span>fieldnote<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Main navigation"><a href="#sources">Search sources</a><a href="#tracker">My tracker</a></nav>
+    <nav aria-label="Main navigation"><a href="#sources">Search sources</a><a href="#review">Review a role</a><a href="#tracker">My tracker</a></nav>
     <span class="privacy"><span class="privacy-dot"></span>Saved in this browser</span>
   </header>
 
@@ -38,6 +38,25 @@
       <p class="source-footnote">Search results are leads, not proof of sponsorship. Check the employer’s current posting, applicant restrictions, closing date, and application destination.</p>
     </section>
 
+    <section class="section review-section" id="review">
+      <div class="section-heading"><div><p class="eyebrow">A FIRST STEP TOWARD AN AGENT</p><h2>Review a role with evidence.</h2></div><p class="section-note">Paste a posting to get a transparent local match score. Then copy a review prompt to an AI chat you choose. Nothing is sent from this page.</p></div>
+      <div class="review-layout">
+        <form id="review-form" class="job-form review-form">
+          <h3>Job and candidate details</h3>
+          <div class="form-row"><label>Market<select name="country" required><option value="Canada">Canada</option><option value="UAE">United Arab Emirates</option><option value="Australia">Australia</option><option value="USA">United States</option><option value="Luxembourg">Luxembourg</option><option value="Finland">Finland</option></select></label><label>Role title<input name="title" required placeholder="e.g. HSE Advisor"></label></div>
+          <div class="form-row"><label>Employer<input name="company" placeholder="Company name"></label><label>Candidate’s relevant years<input name="years" type="number" min="0" max="60" placeholder="Enter years"></label></div>
+          <label>Candidate keywords, qualifications, and sectors<textarea name="profile" rows="3" placeholder="Enter verified terms separated by commas. Saved only in this browser."></textarea></label>
+          <div class="form-row"><label>What the posting says about work authorization<select name="sponsorship"><option value="unknown">No clear statement found</option><option value="stated">Employer says sponsorship is available</option><option value="unavailable">Requires existing work rights / no sponsorship</option></select></label><label>Posting source<select name="source"><option value="employer">Employer career page</option><option value="official">Official government job service</option><option value="board">Job board or recruiter</option><option value="other">Other / not checked</option></select></label></div>
+          <label>Job posting text<textarea name="description" rows="8" required placeholder="Paste the job title, responsibilities, qualifications, and any work-authorization text here."></textarea></label>
+          <div class="form-row"><label>Posting link<input name="url" type="url" placeholder="https://…"></label><label>Posting date<input name="date" type="date"></label></div>
+          <label class="check-label"><input name="open" type="checkbox"> I confirmed this posting is still open</label>
+          <button class="button button-dark" type="submit">Review this role <span aria-hidden="true">↗</span></button>
+          <p class="form-hint">This score is a guide, not a hiring decision. Verify requirements and sponsorship on the employer’s current posting.</p>
+        </form>
+        <div id="review-result" class="review-result"><div class="empty-state"><span class="empty-icon">✳</span><h4>Your review will appear here.</h4><p>Enter candidate keywords and a job posting to see the match and any eligibility uncertainty.</p></div></div>
+      </div>
+    </section>
+
     <section class="section tracker-section" id="tracker">
       <div class="section-heading"><div><p class="eyebrow">KEEP THE SIGNAL, LOSE THE SCRAMBLE</p><h2>Your opportunity tracker.</h2></div><p class="section-note">Add a role you found, save its source, and keep the next action visible. Your entries stay on this device.</p></div>
       <div class="tracker-layout">
@@ -56,7 +75,7 @@
     </section>
 
     <section class="check-section"><div class="check-icon">✓</div><div><p class="eyebrow">BEFORE YOU APPLY</p><h2>Three checks worth making.</h2></div><div class="checks"><article><b>01</b><h3>Is it real and open?</h3><p>Confirm the role on the employer’s site and note the closing date.</p></article><article><b>02</b><h3>Can you apply?</h3><p>Read work-authorization and location requirements closely.</p></article><article><b>03</b><h3>Does the fit hold up?</h3><p>Compare required credentials and duties with your verified experience.</p></article></div></section>
-    <section class="privacy-section"><div><p class="eyebrow">YOUR INFORMATION STAYS WITH YOU</p><h2>Private by default.</h2></div><p>This page does not connect to your email, job-board accounts, or AI services. Saved entries live in this browser’s local storage. They do not sync between devices. Use <b>Download backup</b> to keep a copy, and avoid saving information you do not want on this device.</p><button id="clear-btn" class="text-button danger" type="button">Clear saved roles</button></section>
+    <section class="privacy-section"><div><p class="eyebrow">YOUR INFORMATION STAYS WITH YOU</p><h2>Private by default.</h2></div><p>This page does not connect to your email, job-board accounts, or AI services. Saved roles and candidate keywords live in this browser’s local storage. They do not sync between devices. Use <b>Download backup</b> to keep a copy, and avoid entering anything you do not want on this device. Copying a review prompt to an AI chat sends the included text to that AI provider.</p><button id="clear-btn" class="text-button danger" type="button">Clear local data</button></section>
   </main>
   <footer><a class="brand" href="#home"><span class="brand-mark">F</span><span>fieldnote<span class="brand-dot">.</span></span></a><span>A steady hand for the next move.</span><span>Independent job-search workspace · Free to use</span></footer>
   <script src="app.js"></script>
