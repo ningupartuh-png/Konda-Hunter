@@ -1,21 +1,24 @@
 # Fieldnote — HSE opportunity workspace
 
-A free, static job-search workspace for GitHub Pages. It provides reputable source shortcuts and a local opportunity tracker.
+A free, static job-search workspace for GitHub Pages. It provides reputable source shortcuts, local role scoring, AI prompt preparation, and an opportunity tracker.
 
 ## What it does
 
 - Opens public job sources for Canada, UAE, Australia, USA, Luxembourg, and Finland.
+- Scores a pasted posting locally using a transparent rule-based rubric: role title (40), candidate keyword overlap (20), sector overlap (15), experience fit (10), and source/freshness evidence (15).
+- Flags sponsorship as stated, unclear, or unavailable; sponsorship is shown separately from the score.
+- Builds a review prompt that the candidate can copy to an AI chat they choose.
 - Saves role details and application stages in the current browser using local storage.
 - Exports a JSON backup and can clear local entries.
 - Works without an API key or paid service.
 
 ## What it does not do
 
-This static site does not connect to Gmail, Indeed accounts, FoundRole, or an AI model. It does not run scheduled searches, send applications, or sync data. Use the connected apps and the companion agent instructions in the Codex workspace for assisted searching and review. Never treat a search-board result as proof of sponsorship; verify with the employer.
+This static site does not connect to Gmail, Indeed accounts, FoundRole, or an AI model. The local score is a transparent estimate, not an AI decision or proof of eligibility. It does not run scheduled searches, send applications, monitor email, or sync data. Copying a generated prompt and pasting it into ChatGPT, Claude, or Gemini sends that text to the selected provider. Never treat a search-board result as proof of sponsorship; verify with the employer.
 
 ## Privacy
 
-The published source contains no candidate CV, personal profile, email access, or saved applications. Entries added in the page are stored only in the browser profile that created them. They do not sync across devices. Avoid entering unnecessary sensitive data on shared devices.
+The published source contains no candidate CV, personal profile, email access, or saved applications. Candidate keywords and job records entered in the page are stored only in the browser profile that created them. They do not sync across devices. Avoid entering unnecessary sensitive data on shared devices. Clear local data removes saved roles and candidate keywords from that browser.
 
 ## Publish with GitHub Pages
 
@@ -24,7 +27,7 @@ The published source contains no candidate CV, personal profile, email access, o
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the default branch and **/(root)**, then save.
 4. When GitHub Pages finishes building, open the URL shown in that Pages panel.
 
-The connected GitHub view currently does not expose an existing repository or a repository-creation action, so a repository must be created or connected before publication. Review the files and choose a public/private repository before uploading. A public GitHub Pages site is visible to anyone with its URL.
+GitHub Pages on GitHub Free requires a public repository, and the published site is visible to anyone with its URL.
 
 ## Local preview
 
