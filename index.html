@@ -45,13 +45,14 @@
           <h3>Job and candidate details</h3>
           <div class="form-row"><label>Market<select name="country" required><option value="Canada">Canada</option><option value="UAE">United Arab Emirates</option><option value="Australia">Australia</option><option value="USA">United States</option><option value="Luxembourg">Luxembourg</option><option value="Finland">Finland</option></select></label><label>Role title<input name="title" required placeholder="e.g. HSE Advisor"></label></div>
           <div class="form-row"><label>Employer<input name="company" placeholder="Company name"></label><label>Candidate’s relevant years<input name="years" type="number" min="0" max="60" placeholder="Enter years"></label></div>
-          <label>Candidate keywords, qualifications, and sectors<textarea name="profile" rows="3" placeholder="Enter verified terms separated by commas. Saved only in this browser."></textarea></label>
+          <label>Candidate skills and duties<textarea name="skills" rows="3" placeholder="Verified HSE duties and skills, separated by commas. Saved only in this browser."></textarea></label>
+          <div class="form-row"><label>Candidate qualifications<textarea name="qualifications" rows="3" placeholder="Verified certificates, licenses, and education."></textarea></label><label>Candidate sectors<textarea name="sectors" rows="3" placeholder="Construction, infrastructure, power, hospitality…"></textarea></label></div>
           <div class="form-row"><label>What the posting says about work authorization<select name="sponsorship"><option value="unknown">No clear statement found</option><option value="stated">Employer says sponsorship is available</option><option value="unavailable">Requires existing work rights / no sponsorship</option></select></label><label>Posting source<select name="source"><option value="employer">Employer career page</option><option value="official">Official government job service</option><option value="board">Job board or recruiter</option><option value="other">Other / not checked</option></select></label></div>
           <label>Job posting text<textarea name="description" rows="8" required placeholder="Paste the job title, responsibilities, qualifications, and any work-authorization text here."></textarea></label>
           <div class="form-row"><label>Posting link<input name="url" type="url" placeholder="https://…"></label><label>Posting date<input name="date" type="date"></label></div>
           <label class="check-label"><input name="open" type="checkbox"> I confirmed this posting is still open</label>
           <button class="button button-dark" type="submit">Review this role <span aria-hidden="true">↗</span></button>
-          <p class="form-hint">This score is a guide, not a hiring decision. Verify requirements and sponsorship on the employer’s current posting.</p>
+          <p class="form-hint">Scoring v2 separates title and duty fit, required qualifications, sectors, experience, and posting evidence. Sponsorship stays a separate eligibility gate. This is a guide, not a hiring decision.</p>
         </form>
         <div id="review-result" class="review-result"><div class="empty-state"><span class="empty-icon">✳</span><h4>Your review will appear here.</h4><p>Enter candidate keywords and a job posting to see the match and any eligibility uncertainty.</p></div></div>
       </div>
@@ -81,3 +82,4 @@
   <script src="app.js"></script>
 </body>
 </html>
+
