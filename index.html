@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c2b">
+  <meta name="description" content="A private, browser-based workspace for finding and tracking HSE opportunities.">
+  <title>Fieldnote — HSE opportunity workspace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Fieldnote home"><span class="brand-mark">F</span><span>fieldnote<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#sources">Search sources</a><a href="#tracker">My tracker</a></nav>
+    <span class="privacy"><span class="privacy-dot"></span>Saved in this browser</span>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR CAREER, WITH A CLEARER PLAN</p>
+        <h1>Good work deserves<br><em>a safer landing.</em></h1>
+        <p class="hero-text">Find HSE roles, check the details that matter, and keep your next steps in one calm place.</p>
+        <a class="button button-light" href="#sources">Explore job sources <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="path"></div><div class="marker"><span>HSE</span></div>
+        <div class="art-note">One thoughtful<br>step at a time.</div>
+      </div>
+      <div class="hero-bottom"><span>01 — SEARCH WITH INTENTION</span><span>02 — CHECK THE EVIDENCE</span><span>03 — TAKE THE NEXT STEP</span></div>
+    </section>
+
+    <section class="section sources-section" id="sources">
+      <div class="section-heading"><div><p class="eyebrow">A GOOD PLACE TO BEGIN</p><h2>Search the right places.</h2></div><p class="section-note">Start with official services and employer career pages. Use job boards to discover openings, then confirm the details with the employer.</p></div>
+      <div class="source-toolbar"><label for="country">Choose a market</label><select id="country"><option value="CA">Canada · priority</option><option value="AE">United Arab Emirates</option><option value="AU">Australia</option><option value="US">United States</option><option value="LU">Luxembourg</option><option value="FI">Finland</option></select><span id="market-note">Start with federal job listings open to international candidates and employer career sites.</span></div>
+      <div class="source-grid" id="source-grid"></div>
+      <p class="source-footnote">Search results are leads, not proof of sponsorship. Check the employer’s current posting, applicant restrictions, closing date, and application destination.</p>
+    </section>
+
+    <section class="section tracker-section" id="tracker">
+      <div class="section-heading"><div><p class="eyebrow">KEEP THE SIGNAL, LOSE THE SCRAMBLE</p><h2>Your opportunity tracker.</h2></div><p class="section-note">Add a role you found, save its source, and keep the next action visible. Your entries stay on this device.</p></div>
+      <div class="tracker-layout">
+        <form id="job-form" class="job-form">
+          <h3>Add a role</h3>
+          <label>Job title<input name="title" required placeholder="e.g. HSE Advisor"></label>
+          <div class="form-row"><label>Employer<input name="company" required placeholder="Company name"></label><label>Location<input name="location" placeholder="City / region"></label></div>
+          <div class="form-row"><label>Posting link<input name="url" type="url" placeholder="https://…"></label><label>Posting date<input name="date" type="date"></label></div>
+          <div class="form-row"><label>Sponsorship evidence<select name="sponsorship"><option value="unknown">Not checked yet</option><option value="stated">Posting says support is available</option><option value="unavailable">Posting says no support / existing right required</option></select></label><label>Stage<select name="stage"><option>To review</option><option>Shortlisted</option><option>Preparing</option><option>Applied</option><option>Interview</option><option>Closed</option></select></label></div>
+          <label>Notes<textarea name="notes" rows="3" placeholder="Fit, requirements, questions to verify…"></textarea></label>
+          <button class="button button-dark" type="submit">Save opportunity <span aria-hidden="true">＋</span></button>
+          <p class="form-hint">Keep sensitive details out of the notes if you might share this screen.</p>
+        </form>
+        <div class="tracker-list-wrap"><div class="tracker-head"><h3>Saved roles <span id="job-count">0</span></h3><button id="export-btn" class="text-button" type="button">Download backup ↓</button></div><div id="job-list" class="job-list"><div class="empty-state"><span class="empty-icon">✳</span><h4>Your next opportunity starts here.</h4><p>Save a posting to keep its source, sponsorship check, and next step together.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="check-section"><div class="check-icon">✓</div><div><p class="eyebrow">BEFORE YOU APPLY</p><h2>Three checks worth making.</h2></div><div class="checks"><article><b>01</b><h3>Is it real and open?</h3><p>Confirm the role on the employer’s site and note the closing date.</p></article><article><b>02</b><h3>Can you apply?</h3><p>Read work-authorization and location requirements closely.</p></article><article><b>03</b><h3>Does the fit hold up?</h3><p>Compare required credentials and duties with your verified experience.</p></article></div></section>
+    <section class="privacy-section"><div><p class="eyebrow">YOUR INFORMATION STAYS WITH YOU</p><h2>Private by default.</h2></div><p>This page does not connect to your email, job-board accounts, or AI services. Saved entries live in this browser’s local storage. They do not sync between devices. Use <b>Download backup</b> to keep a copy, and avoid saving information you do not want on this device.</p><button id="clear-btn" class="text-button danger" type="button">Clear saved roles</button></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">F</span><span>fieldnote<span class="brand-dot">.</span></span></a><span>A steady hand for the next move.</span><span>Independent job-search workspace · Free to use</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
